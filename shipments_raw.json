@@ -1,0 +1,81 @@
+{
+  "shipments": [
+    {
+      "shipment_id": "SHP-1001",
+      "date": "2026-03-26",
+      "origin": "Casablanca Port",
+      "destination": "Rabat Hub",
+      "status": "delivered",
+      "planned_delivery_days": 1,
+      "actual_delivery_days": 1,
+      "carrier": "Atlas Logistics",
+      "weight_kg": 1200
+    },
+    {
+      "shipment_id": "SHP-1002",
+      "date": "2026-03-26",
+      "origin": "Tangier Port",
+      "destination": "Casablanca Hub",
+      "status": "delayed",
+      "planned_delivery_days": 2,
+      "actual_delivery_days": 4,
+      "carrier": "North Cargo",
+      "weight_kg": 850
+    },
+    {
+      "shipment_id": "SHP-1003",
+      "date": "2026-03-26",
+      "origin": "Agadir Warehouse",
+      "destination": "Marrakesh Hub",
+      "status": "in_transit",
+      "planned_delivery_days": 1,
+      "actual_delivery_days": 1,
+      "carrier": "Sahara Freight",
+      "weight_kg": 620
+    },
+    {
+      "shipment_id": "SHP-1004",
+      "date": "2026-03-26",
+      "origin": "Casablanca Port",
+      "destination": "Fes Hub",
+      "status": "delivered",
+      "planned_delivery_days": 2,
+      "actual_delivery_days": 2,
+      "carrier": "Atlas Logistics",
+      "weight_kg": 1420
+    },
+    {
+      "shipment_id": "SHP-1005",
+      "date": "2026-03-26",
+      "origin": "Tangier Port",
+      "destination": "Rabat Hub",
+      "status": "delayed",
+      "planned_delivery_days": 1,
+      "actual_delivery_days": 3,
+      "carrier": "North Cargo",
+      "weight_kg": 710
+    },
+    {
+      "shipment_id": "SHP-1006",
+      "date": "2026-03-26",
+      "origin": "Kenitra Depot",
+      "destination": "Casablanca Hub",
+      "status": "delivered",
+      "planned_delivery_days": 1,
+      "actual_delivery_days": 1,
+      "carrier": "City Transport",
+      "weight_kg": 530
+    },
+    {
+      "shipment_id": "SHP-1007",
+      "date": "2026-03-26",
+      "origin": "Agadir Warehouse",
+      "destination": "Casablanca Hub",
+      "status": "cancelled",
+      "planned_delivery_days": 2,
+      "actual_delivery_days": 0,
+      "carrier": "Sahara Freight",
+      "weight_kg": 460
+    }
+  ]
+}
